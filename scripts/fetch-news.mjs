@@ -145,3 +145,7 @@ console.log(`Wrote ${news.gaming.length} gaming, ${news.hardware.length} hardwar
 // Also refresh the YouTube uploads (see fetch-videos.mjs)
 try { await import("./fetch-videos.mjs"); }
 catch (e) { console.log(`✗ YouTube update failed: ${e.message}`); }
+
+// Make browsers pick up updated CSS/JS straight away (see stamp-assets.mjs)
+try { await import("./stamp-assets.mjs"); }
+catch (e) { console.log(`✗ Version stamping failed: ${e.message}`); }
